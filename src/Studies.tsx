@@ -321,7 +321,7 @@ export function Services() {
     >
       <div className="block stage">
         <p className="label">
-          <span>02</span>What we do
+          What we do
         </p>
         <div className="rail-title">
           <h2>

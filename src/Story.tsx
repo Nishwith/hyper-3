@@ -12,10 +12,9 @@ import process from '../shared/content/process.json'
 import contact from '../shared/content/contact.json'
 
 const info = contact.entries[0]
-function Label({ n, children }: { n: string; children: string }) {
+function Label({ children }: { children: string }) {
   return (
     <p className="label">
-      <span>{n}</span>
       {children}
     </p>
   )
@@ -117,7 +116,7 @@ function Portfolio() {
   }
   return (
     <section className="block dark" id="feed">
-      <Label n="03">Fresh from the feed</Label>
+      <Label>Fresh from the feed</Label>
       <div className="rail-title">
         <h2>
           Latest <em>drops.</em>
@@ -259,7 +258,7 @@ export default function Story() {
   return (
     <div ref={scope} className="story">
       <section className="block manifesto" id="about">
-        <Label n="01">The HXM way</Label>
+        <Label>The HXM way</Label>
         <h2>
           Most brands don’t have a visibility problem. They have a{' '}
           <em>sameness</em> problem.
@@ -274,7 +273,7 @@ export default function Story() {
       <Portfolio />
       <section className="block impact">
         <h2 className="sr-only">Impact</h2>
-        <Label n="04">Impact</Label>
+        <Label>Impact</Label>
         <dl>
           {statistics.entries.map(({ value, description }) => (
             <div key={value} className="stat">
@@ -285,7 +284,7 @@ export default function Story() {
         </dl>
       </section>
       <section className="block brands">
-        <Label n="05">Behind the lens</Label>
+        <Label>Behind the lens</Label>
         <h2>
           Brands we’ve <em>shot for.</em>
         </h2>
@@ -300,7 +299,7 @@ export default function Story() {
         </ul>
       </section>
       <section className="block" id="founders">
-        <Label n="06">The founders</Label>
+        <Label>The founders</Label>
         <h2>
           Two minds. <em>One engine.</em>
         </h2>
@@ -324,7 +323,7 @@ export default function Story() {
         </div>
       </section>
       <section className="block journey" id="process">
-        <Label n="07">How we work</Label>
+        <Label>How we work</Label>
         <h2>
           From brief to <em>breakthrough.</em>
         </h2>
