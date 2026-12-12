@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Art of X · Refinement review</title>
+<style>
+body{background:#f5f2ec;color:#101010;font:16px/1.4 Arial,sans-serif;margin:4vw}
+h1{font-size:clamp(42px,6vw,92px);letter-spacing:-.07em;margin:.3em 0}i{color:#3620e8;font-family:Georgia;font-weight:400}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;border-top:1px solid #999;padding:20px 0}
+h2{font-size:26px;letter-spacing:-.04em;margin-top:56px}figure{margin:0;text-align:center}figcaption{padding-bottom:12px}
+img,video{width:100%;display:block;border:1px solid #10101024}video{max-height:70vh;background:#101010}
+.mobile img{max-width:390px;margin:auto}nav{position:sticky;top:0;padding:14px 0;background:#f5f2ec}
+button,a{color:inherit}button{font:inherit;border:1px solid #10101050;background:none;border-radius:30px;padding:12px 20px;cursor:pointer}
+button[aria-pressed=true]{background:#3620e8;color:white}
+@media(max-width:640px){section{grid-template-columns:1fr}button{font-size:14px;padding:10px 14px}}
+</style>
+<header>HYPERDRIVE X MEDIA &nbsp; / &nbsp; SAMPLE 03</header>
+<h1>The Art of X <i>in motion.</i></h1>
+<section><figure><figcaption>Desktop</figcaption><video controls preload="metadata" poster="after/opening-1440.jpg" src="after/tour-1440.webm"></video></figure><figure><figcaption>Mobile</figcaption><video controls preload="metadata" poster="after/opening-390.jpg" src="after/tour-390.webm"></video></figure></section>
+<nav><button onclick="show(1440)">Desktop</button> <button onclick="show(390)">Mobile</button> &nbsp; <a href="http://127.0.0.1:4176/">Local preview ↗</a></nav>
+<main></main>
+<script>
+const pairs=[['Opening','hero','opening'],['Philosophy','about'],...['Brand Strategy','Creative Production','Brand Storytelling','Personal Branding','Social Media Strategy','Digital Growth'].map((title,i)=>[title,'service'+i]),['Work','feed'],['Impact','impact'],['Clients','brands'],['Founders','founders'],['Process','process'],['Closing','ending'],['Enquiry','enquiry','brief']]
+function show(width){
+ const main=document.querySelector('main')
+ document.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',width===(i?390:1440)))
+ main.className=width===390?'mobile':''
+ main.innerHTML=pairs.map(([title,old,current=old])=>'<h2>'+title+'</h2><section>'+[old,current].map((key,i)=>{
+ const src=(i?'after/':'before/')+key+'-'+width+'.jpg'
+ return '<figure><figcaption>'+(i?'Refined':'Original')+'</figcaption><a href="'+src+'"><img loading="lazy" src="'+src+'" alt="'+title+'"></a></figure>'
+ }).join('')+'</section>').join('')
+}
+show(1440)
+</script></html>

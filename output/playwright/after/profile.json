@@ -1,0 +1,52 @@
+[
+  {
+    "variant": "blank",
+    "frames": 145,
+    "over25": [],
+    "tasks": []
+  },
+  {
+    "variant": "animated",
+    "frames": 104,
+    "over25": [
+      33,
+      50,
+      100,
+      67,
+      233,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      2467
+    ],
+    "tasks": [
+      63,
+      82
+    ]
+  },
+  {
+    "variant": "reduced",
+    "frames": 145,
+    "over25": [],
+    "tasks": []
+  },
+  {
+    "variant": "animated",
+    "frames": 139,
+    "over25": [
+      33,
+      33,
+      50,
+      33,
+      33,
+      33
+    ],
+    "tasks": []
+  }
+]
